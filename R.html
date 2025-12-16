@@ -1,0 +1,123 @@
++<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration System</title>
+    <link rel="stylesheet" href="R.css">
+    <script src="R.js" defer></script>
+</head>
+<body>
+   <div class="container">
+    <header>
+        <div class="logo">
+            <i class="fas fa-graduation-cap"></i>
+            <h1>Student Registration System</h1>
+        </div>
+        <button class="theme-toggle" id="themeToggle"><i class="fas fa-moon"></i></button>
+    </header>
+
+    <div class="app-container">
+        <div class="card">
+            <div class="card-header">
+                <h2>Register Students</h2>
+            </div>
+
+            <div class="tabs">
+                <div class="tab-active" data-tab="register">Register</div>
+                <div class="tab" data-tab="view">View Students</div>
+            </div>
+
+            <div class="tab-content active" id="registerTab">
+                <form id="studentForm">
+                    <div class="form-group">
+                        <label for="studentName">Full Name</label>
+                        <input type="text" id="studentName" class="form-control" placeholder="Enter Full Name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="studentId">Student ID</label>
+                        <input type="text" id="studentId" class="form-control" placeholder="Enter Student ID" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="studentEmail">Email</label>
+                        <input type="email" id="studentEmail" class="form-control" placeholder="Enter Email Address" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="studentMajor">Major</label>
+                        <input type="text" id="studentMajor" class="form-control" placeholder="Enter Major" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="studentPhoto">Photo</label>
+                        <input type="file" id="studentPhoto" class="form-control" accept="image/*" required>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block">Register Student</button>
+                </form>
+            </div>
+
+            <div class="tab-content" id="viewTab">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" class="form-control search-control" id="searchInput" placeholder="Search Students...">
+                </div>
+
+                <div class="students-list" id="studentsList">
+                <!-- student items will be added here dynamically     -->
+                 <div class="empty-state">
+                    <i class="fas fa-user-graduate"></i>
+                    <h3>No Students Registered</h3>
+                    <p>Add students using the registration form</p>
+                 </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-header">
+                <h2>Student Details</h2>
+            </div>
+
+            <div class="student-details" id="studentDetails">
+                <img src="" alt="Student photo" class="student-photo" id="detailPhoto">
+                <div class="detail-row">
+                    <div class="detail-label">Name:</div>
+                    <div class="detail-value" id="detailName">Select a student to view details</div>
+                </div>
+
+                <div class="detail-row">
+                    <div class="detail-label">ID:</div>
+                    <div class="detail-value" id="detailId">-</div>
+                </div>
+
+                <div class="detail-row">
+                    <div class="detail-label">Email:</div>
+                    <div class="detail-value" id="detailEmail">-</div>
+                </div>
+
+                <div class="detail-row">
+                    <div class="detail-label">Major:</div>
+                    <div class="detail-value" id="detailMajor">-</div>
+                </div>
+
+                <div class="detail-row">
+                    <div class="detail-label">Registration Date:</div>
+                    <div class="detail-value" id="detailDate">-</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Student Registration System &copy; 2025 | Modern & Efficient</p>
+    </footer>
+   </div> 
+
+   <div class="notification" id="notification">
+    Student Registered Successfully!
+   </div>
+</body>
+</html>
